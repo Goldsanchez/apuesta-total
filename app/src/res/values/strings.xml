@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Apuestatotal</string>
+    <string name="betday_lite">BetDay Lite</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="my_bets">My Bets</string>
+    <string name="bet_details">Bet Details</string>
+    <string name="no_bets_yet">No bets yet. Start betting!</string>
+    <string name="bet_not_found">Bet not found</string>
+    <string name="event">Event</string>
+    <string name="selection">Selection</string>
+    <string name="odds">Odds</string>
+    <string name="status">Status</string>
+    <string name="clear_all">Clear All</string>
+    <string name="bet_placed_msg">Bet placed: %1$s vs %2$s (%3$s)</string>
+    <string name="all_bets_cleared">All bets cleared</string>
+    <string name="label_1">1</string>
+    <string name="label_x">X</string>
+    <string name="label_2">2</string>
+</resources>
