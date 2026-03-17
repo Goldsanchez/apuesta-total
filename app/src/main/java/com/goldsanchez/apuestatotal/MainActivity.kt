@@ -7,7 +7,6 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
@@ -56,7 +55,7 @@ fun MainApp(viewModel: BetViewModel) {
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = navBackStackEntry?.destination
 
-    MainAppShell(
+    MainAppContent(
         currentDestination = currentDestination,
         onNavigate = { route ->
             navController.navigate(route) {
@@ -94,7 +93,7 @@ fun MainApp(viewModel: BetViewModel) {
 }
 
 @Composable
-fun MainAppShell(
+fun MainAppContent(
     currentDestination: NavDestination?,
     onNavigate: (String) -> Unit,
     content: @Composable (Modifier) -> Unit
@@ -129,7 +128,7 @@ sealed class Screen(val route: String, val labelResId: Int, val icon: androidx.c
 @Composable
 fun MainAppPreview() {
     ApuestatotalTheme {
-        MainAppShell(
+        MainAppContent(
             currentDestination = null,
             onNavigate = {},
             content = { modifier ->
